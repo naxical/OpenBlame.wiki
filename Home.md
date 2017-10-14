@@ -1,0 +1,1 @@
+Welcome to the OpenBlame wiki! Here we'll be posting updates, current work that's going on, and the status of the project.
